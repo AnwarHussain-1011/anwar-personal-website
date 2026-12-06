@@ -65,9 +65,8 @@ export default function AboutPage() {
             During my Master&apos;s research with Prof. Jung-Hua Wang, I worked closely on retrospective
             two-center embryo microscopy datasets from Taichung Veterans General Hospital and Chung Shan
             Medical University Hospital, developing SiameseCV and EMBRACE-MTL and contributing to the
-            2025 Best AI Awards-winning Embryologist AI Assistant. I am now continuing doctoral studies
-            in Electrical Engineering and Computer Science at NTUT while interning as a Junior Software
-            Engineer (AI) at TAO Digital Solutions.
+            2025 Best AI Awards-winning Embryologist AI Assistant. I am currently interning as a Junior
+            Software Engineer (AI) at TAO Digital Solutions.
           </p>
         </div>
 

@@ -11,7 +11,7 @@ export const PROFILE = {
   statement:
     "Building intelligent, scalable AI systems through rigorous research, advanced machine learning, computer vision, and production-grade software engineering.",
   bioShort:
-    "Master's graduate in Applied Artificial Intelligence from National Taiwan Ocean University (GPA 3.9/4.0), currently pursuing PhD studies in Electrical Engineering and Computer Science at National Taipei University of Technology (NTUT) and contributing as a Junior Software Engineer (AI) Intern at TAO Digital Solutions. My work bridges spatially interpretable biomedical computer vision, multi-task learning, vision-language systems, and full-stack AI engineering.",
+    "Master's graduate in Applied Artificial Intelligence from National Taiwan Ocean University (GPA 3.9/4.0), currently contributing as a Junior Software Engineer (AI) Intern at TAO Digital Solutions. My work bridges spatially interpretable biomedical computer vision, multi-task learning, vision-language systems, and full-stack AI engineering.",
   location: "Keelung & Taipei, Taiwan",
   email: "sofianwar2001@gmail.com",
   phone: "+886-0903-813082",

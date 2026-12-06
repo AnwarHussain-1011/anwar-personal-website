@@ -147,9 +147,9 @@ export function HeroSection() {
                   </dd>
                 </div>
                 <div className="rounded-lg border border-border bg-canvas p-3">
-                  <dt className="text-[11px] text-muted">Current Affiliation</dt>
+                  <dt className="text-[11px] text-muted">Current Role</dt>
                   <dd className="mt-0.5 text-xs font-semibold text-foreground">
-                    NTUT Ph.D. · TAO Digital AI
+                    Junior SWE (AI) · TAO Digital
                   </dd>
                 </div>
               </dl>

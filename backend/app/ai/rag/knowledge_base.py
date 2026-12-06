@@ -46,15 +46,6 @@ VERIFIED_CORPUS: list[KnowledgeChunk] = [
         ),
     ),
     KnowledgeChunk(
-        source="NTUT-i_card.pdf & ARC_2027 (1).pdf",
-        section="Ph.D. Enrollment (NTUT)",
-        text=(
-            "Anwar is enrolled in the Ph.D. Program (College of Electrical Engineering and Computer Science, "
-            "International Student Special Program) at National Taipei University of Technology (NTUT / Taipei Tech), "
-            "Taipei, Taiwan, beginning Fall 2026."
-        ),
-    ),
-    KnowledgeChunk(
         source="Degree BTech IT & Transcript (1).pdf",
         section="B.Tech Information Technology",
         text=(

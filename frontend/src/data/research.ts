@@ -524,12 +524,12 @@ export const RESEARCH_STUDIES: ResearchStudy[] = [
   },
   {
     slug: "future-clinical-federated-ai",
-    title: "Future PhD Agenda: Multi-Center Calibration, Uncertainty & Privacy-Preserving Clinical AI",
-    shortTitle: "PhD Research Agenda",
+    title: "Future Research Agenda: Multi-Center Calibration, Uncertainty & Privacy-Preserving Clinical AI",
+    shortTitle: "Future Research Agenda",
     theme: "federated-privacy-ai",
     status: "Proposed Direction",
-    timeframe: "2026 – Ongoing (NTUT PhD)",
-    institution: "National Taipei University of Technology (NTUT)",
+    timeframe: "2026 – Proposed",
+    institution: "National Taiwan Ocean University · Future Research",
     headlineMetrics: [
       { label: "Status", value: "Proposed", context: "Grounded in M.Sc. thesis Future Work" },
       { label: "Focus 1", value: "External Validation", context: "Multi-center & multi-device shift" },

@@ -2,19 +2,6 @@ import type { CertificationOrTraining, EducationItem } from "@/types/portfolio";
 
 export const EDUCATION: EducationItem[] = [
   {
-    id: "ntut-phd",
-    degree: "Doctor of Philosophy (Ph.D.)",
-    field: "Electrical Engineering and Computer Science (International Student Special Program)",
-    institution: "National Taipei University of Technology (NTUT / Taipei Tech)",
-    country: "Taipei, Taiwan",
-    period: "Fall 2026 – Present",
-    status: "In Progress",
-    notes:
-      "Verified via official NTUT Student ID (電資學院外國學生專班) and Taiwan Resident Certificate issued August 2026. Specific dissertation topic and advisor details will be added once formalized.",
-    coursework: [],
-    sourceDoc: "NTUT-i_card.pdf, ARC_2027 (1).pdf",
-  },
-  {
     id: "ntou-msc",
     degree: "Master of Science (M.Sc.)",
     field: "International Master Program in Applied Artificial Intelligence",
