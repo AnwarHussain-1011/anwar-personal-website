@@ -1,0 +1,9 @@
+# The deployable site is the Next.js app in frontend/.
+# The FastAPI service in backend/ is not built or deployed by Netlify.
+[build]
+  base = "frontend"
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
