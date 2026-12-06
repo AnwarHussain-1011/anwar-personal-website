@@ -2,6 +2,9 @@
 target-version = "py311"
 line-length = 105
 
+[tool.pytest.ini_options]
+pythonpath = ["151214"]
+
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP"]
 ignore = ["E501"]
