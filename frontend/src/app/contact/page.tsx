@@ -71,14 +71,22 @@ export default function ContactPage() {
       throw new Error("Using Netlify Forms");
     } catch {
       try {
-        const res = await fetch("/api/contact", {
+        const res = await fetch("https://formsubmit.co/ajax/sofianwar2001@gmail.com", {
           method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(values),
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json",
+          },
+          body: JSON.stringify({
+            name: values.name,
+            email: values.email,
+            _subject: `[Portfolio - ${values.category}] ${values.subject}`,
+            category: values.category,
+            message: values.message,
+          }),
         });
         if (!res.ok) {
-          const errBody = await res.json().catch(() => ({}));
-          throw new Error(errBody?.detail || `Contact error (${res.status})`);
+          throw new Error(`Email service returned ${res.status}`);
         }
         toast.success("Message sent successfully!");
         setSubmittedNote("Your message has been sent. Thank you for reaching out!");
