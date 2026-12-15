@@ -48,25 +48,58 @@ export default function ContactPage() {
   const onSubmit = async (values: ContactFormValues) => {
     setSubmitting(true);
     setSubmittedNote(null);
+
+    const isLocalHost =
+      typeof window !== "undefined" &&
+      (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1");
+    const hasCustomBackend = Boolean(process.env.NEXT_PUBLIC_API_BASE_URL);
+
     try {
-      const resp = await apiFetch<{ status: string; message: string; reference_id: string }>(
-        "/api/v1/contact",
-        {
+      if (isLocalHost || hasCustomBackend) {
+        const resp = await apiFetch<{ status: string; message: string; reference_id: string }>(
+          "/api/v1/contact",
+          {
+            method: "POST",
+            body: JSON.stringify(values),
+          }
+        );
+        toast.success("Message submitted successfully");
+        setSubmittedNote(`${resp.message} (Ref: ${resp.reference_id})`);
+        reset({ category: values.category, honeypot: "" });
+        return;
+      }
+      throw new Error("Using Netlify Forms");
+    } catch {
+      try {
+        const body = new URLSearchParams({
+          "form-name": "contact",
+          "bot-field": values.honeypot || "",
+          name: values.name,
+          email: values.email,
+          category: values.category,
+          subject: values.subject,
+          message: values.message,
+        });
+        const netlifyRes = await fetch("/__forms.html", {
           method: "POST",
-          body: JSON.stringify(values),
+          headers: { "Content-Type": "application/x-www-form-urlencoded" },
+          body: body.toString(),
+        });
+        if (!netlifyRes.ok) {
+          throw new Error(`Netlify Forms error (${netlifyRes.status})`);
         }
-      );
-      toast.success("Message submitted successfully");
-      setSubmittedNote(`${resp.message} (Ref: ${resp.reference_id})`);
-      reset({ category: values.category, honeypot: "" });
-    } catch (err) {
-      const msg =
-        err instanceof Error
-          ? err.message
-          : "FastAPI contact service unavailable locally.";
-      toast.error(
-        `Could not reach backend (${msg}). You can email sofianwar2001@gmail.com directly.`
-      );
+        toast.success("Message sent successfully!");
+        setSubmittedNote("Your message has been received. Thank you for reaching out!");
+        reset({ category: values.category, honeypot: "" });
+      } catch (err) {
+        const msg =
+          err instanceof Error
+            ? err.message
+            : "Contact service unavailable.";
+        toast.error(
+          `Could not send message (${msg}). You can email sofianwar2001@gmail.com directly.`
+        );
+      }
     } finally {
       setSubmitting(false);
     }
