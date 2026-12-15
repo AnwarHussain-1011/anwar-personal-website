@@ -71,25 +71,17 @@ export default function ContactPage() {
       throw new Error("Using Netlify Forms");
     } catch {
       try {
-        const body = new URLSearchParams({
-          "form-name": "contact",
-          "bot-field": values.honeypot || "",
-          name: values.name,
-          email: values.email,
-          category: values.category,
-          subject: values.subject,
-          message: values.message,
-        });
-        const netlifyRes = await fetch("/__forms.html", {
+        const res = await fetch("/api/contact", {
           method: "POST",
-          headers: { "Content-Type": "application/x-www-form-urlencoded" },
-          body: body.toString(),
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(values),
         });
-        if (!netlifyRes.ok) {
-          throw new Error(`Netlify Forms error (${netlifyRes.status})`);
+        if (!res.ok) {
+          const errBody = await res.json().catch(() => ({}));
+          throw new Error(errBody?.detail || `Contact error (${res.status})`);
         }
         toast.success("Message sent successfully!");
-        setSubmittedNote("Your message has been received. Thank you for reaching out!");
+        setSubmittedNote("Your message has been sent. Thank you for reaching out!");
         reset({ category: values.category, honeypot: "" });
       } catch (err) {
         const msg =
