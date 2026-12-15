@@ -54,7 +54,6 @@ export default function RootLayout({
     "@context": "https://schema.org",
     "@type": "Person",
     name: PROFILE.name,
-    alternateName: PROFILE.chineseName,
     jobTitle: "AI Engineer & Researcher",
     email: `mailto:${PROFILE.email}`,
     url: siteUrl,

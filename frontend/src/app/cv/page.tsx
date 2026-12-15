@@ -52,7 +52,7 @@ export default function CvPage() {
         {/* Header */}
         <header className="border-b border-border pb-6">
           <h2 className="text-2xl font-bold text-foreground">
-            {PROFILE.name} ({PROFILE.chineseName})
+            {PROFILE.name}
           </h2>
           <p className="mt-1 text-sm text-accent">{PROFILE.primaryPositioning}</p>
           <p className="mt-2 text-xs text-muted">

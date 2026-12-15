@@ -99,6 +99,66 @@ export const PROJECTS: ProjectItem[] = [
     futureImprovements: ["Add Reverse Cleavage (RC) detection and expand multi-clinic TLI validation."],
   },
   {
+    slug: "intelligent-ivf-embryo-vlm-assessment",
+    title: "Intelligent IVF Embryo Assessment Using Vision-Language Models (VLMs) and Deep Learning",
+    category: "Vision-Language Models",
+    status: "Research & Multimodal Exploration",
+    timeframe: "2025 – 2026",
+    shortDescription:
+      "AI-assisted IVF embryo assessment framework integrating Vision-Language Models and deep learning to interpret cleavage-stage embryo microscopy images, exploring Moondream, BLIP, Qwen-VL, Qwen2.5-VL, LLaVA, InternVL, Phi-3.5-Vision, Florence-2, and Llama 3.2 Vision.",
+    keyResults: [
+      "Analyzed cleavage-stage embryo morphology and developmental characteristics",
+      "Generated image-based descriptions of blastomere count, cell arrangement, symmetry, and cytoplasmic fragmentation",
+      "Explored VLM-based visual question answering and structured clinical image descriptions",
+    ],
+    technologies: [
+      "Python",
+      "PyTorch",
+      "Computer Vision",
+      "Deep Learning",
+      "Image Segmentation",
+      "VLMs",
+      "Medical Image Analysis",
+    ],
+    repositoryUrl: "https://github.com/AnwarHussain-1011",
+    repositoryNote: "GitHub profile verified; multimodal evaluation experiments.",
+    overview:
+      "Developed an AI-assisted IVF embryo assessment framework integrating Vision-Language Models and deep learning techniques to interpret cleavage-stage embryo microscopy images. Explored multiple multimodal architectures, including Moondream, BLIP, Qwen-VL, Qwen2.5-VL, TinyVLM, LLaVA, InternVL, MiniCPM-V, Phi-3.5-Vision, PaliGemma, Florence-2, SmolVLM, and Llama 3.2 Vision.",
+    problem:
+      "Conventional embryo assessment relies heavily on subjective visual inspection, while single-score AI models lack natural-language explanations of blastomere count, cell arrangement, symmetry, and cytoplasmic fragmentation.",
+    motivation:
+      "Design an AI-assisted decision-support workflow to help embryologists review embryo morphology more efficiently and support informed IVF embryo assessment.",
+    architecture: [
+      "Computer vision and image segmentation modules for morphological feature extraction",
+      "Multimodal Vision-Language Model (VLM) pipeline for visual question answering and structured clinical descriptions",
+      "Evaluated architectures: Moondream, BLIP, Qwen-VL, Qwen2.5-VL, TinyVLM, LLaVA, InternVL, MiniCPM-V, Phi-3.5-Vision, PaliGemma, Florence-2, SmolVLM, and Llama 3.2 Vision",
+    ],
+    dataset: "Cleavage-stage embryo microscopy images.",
+    preprocessing: "Standardized microscopy image preparation and segmentation-assisted region analysis.",
+    modelSelection:
+      "Comparative exploration across 13 open-source Vision-Language Models paired with deep learning segmentation.",
+    trainingMethodology:
+      "Prompted and adapted multimodal VLM workflows alongside deep learning morphological assessment.",
+    evaluation:
+      "Qualitative and structured evaluation of blastomere count, cell arrangement, symmetry, and fragmentation descriptions.",
+    results: [
+      "Generated structured image-based descriptions covering blastomere count, cell arrangement, symmetry, and cytoplasmic fragmentation.",
+      "Established a decision-support workflow for VLM-based visual question answering on cleavage-stage embryos.",
+    ],
+    implementation: [
+      "Python + PyTorch multimodal VLM experimentation and computer vision integration.",
+    ],
+    challenges: [
+      "Aligning fine-grained biomedical microscopy features with general-purpose VLM visual encoders.",
+    ],
+    limitations: [
+      "Designed as an AI-assisted research and decision-support workflow; clinical deployment requires prospective validation.",
+    ],
+    futureImprovements: [
+      "Standardize quantitative VLM benchmarking and integrate calibrated uncertainty indicators.",
+    ],
+  },
+  {
     slug: "siamesecv-fragmentation",
     title: "SiameseCV Cross-View Fragmentation Engine",
     category: "Computer Vision",

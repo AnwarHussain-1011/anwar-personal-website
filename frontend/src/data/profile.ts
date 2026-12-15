@@ -2,7 +2,6 @@ import type { ReferenceContact, SocialLink, VisitorPathway } from "@/types/portf
 
 export const PROFILE = {
   name: "Anwar Hussain Sofi",
-  chineseName: "蘇安華",
   initials: "AHS",
   primaryPositioning: "AI Engineer | Researcher | Applied Artificial Intelligence",
   headline: "Building Intelligent Systems Through Research and Engineering",

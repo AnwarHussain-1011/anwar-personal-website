@@ -44,7 +44,6 @@ def health_check() -> HealthResponse:
 def get_portfolio_summary() -> dict:
     return {
         "name": "Anwar Hussain Sofi",
-        "chinese_name": "蘇安華",
         "positioning": "AI Engineer | Researcher | Applied Artificial Intelligence",
         "orcid": "0000-0003-1769-7396",
         "github": "https://github.com/AnwarHussain-1011",

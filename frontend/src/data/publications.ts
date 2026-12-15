@@ -29,7 +29,7 @@ export const PUBLICATIONS: PublicationItem[] = [
     id: "ntou-msc-thesis-2026",
     year: "2026",
     title: "Assessment of Cleavage-Stage Embryo Development Using Hetero Machine Learning Models",
-    authors: "Anwar Hussain Sofi (蘇安華) · Advisor: Prof. Jung-Hua Wang (王榮華)",
+    authors: "Anwar Hussain Sofi · Advisor: Prof. Jung-Hua Wang",
     venue: "National Taiwan Ocean University (NTOU), International Master Program in Applied Artificial Intelligence",
     type: "Master's Thesis",
     status: "Completed & Defended (July 10, 2026)",

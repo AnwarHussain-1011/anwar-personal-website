@@ -3,7 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { motion, useReducedMotion } from "framer-motion";
-import { ArrowRight, ArrowUpRight, Download, Mail, Microscope } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Download, Mail } from "lucide-react";
 import { PROFILE, SOCIAL_LINKS } from "@/data/profile";
 
 export function HeroSection() {
@@ -26,9 +26,6 @@ export function HeroSection() {
 
             <h1 className="mt-5 text-4xl font-bold tracking-tight text-foreground sm:text-5xl lg:text-6xl">
               {PROFILE.name}
-              <span className="ml-3 text-2xl font-normal text-muted sm:text-3xl">
-                ({PROFILE.chineseName})
-              </span>
             </h1>
 
             <p className="mt-4 text-xl font-medium tracking-tight text-foreground/90 sm:text-2xl">
@@ -107,10 +104,6 @@ export function HeroSection() {
                     <p className="text-xs text-muted">ORCID {PROFILE.orcid}</p>
                   </div>
                 </div>
-                <span className="inline-flex items-center gap-1 rounded-md border border-border bg-elevated px-2 py-1 font-mono text-[11px] text-muted">
-                  <Microscope className="h-3.5 w-3.5 text-accent" />
-                  Verified
-                </span>
               </div>
 
               <div className="mt-4 overflow-hidden rounded-xl border border-border bg-canvas">

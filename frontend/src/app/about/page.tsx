@@ -47,7 +47,7 @@ export default function AboutPage() {
     <div className="mx-auto max-w-5xl px-4 py-14 sm:px-6">
       <SectionHeading
         eyebrow="About"
-        title={`${PROFILE.name} (${PROFILE.chineseName})`}
+        title={PROFILE.name}
         description={PROFILE.bioShort}
       />
 

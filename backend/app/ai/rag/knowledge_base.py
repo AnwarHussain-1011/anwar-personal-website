@@ -24,7 +24,7 @@ VERIFIED_CORPUS: list[KnowledgeChunk] = [
         source="Anwar_Profile.txt & CV (Anwar_2026 (2).pdf)",
         section="Identity & Positioning",
         text=(
-            "Anwar Hussain Sofi (Chinese name: 蘇安華) is an AI Engineer and Researcher based in Taiwan. "
+            "Anwar Hussain Sofi is an AI Engineer and Researcher based in Taiwan. "
             "Contact: sofianwar2001@gmail.com, +886-0903-813082, WhatsApp 9103005922. "
             "Verified academic & developer identifiers: ORCID 0000-0003-1769-7396, "
             "GitHub https://github.com/AnwarHussain-1011, "
@@ -89,7 +89,7 @@ VERIFIED_CORPUS: list[KnowledgeChunk] = [
             "Embryologist AI Assistant: Interpretation of Reproductive Medical Images via Vision-Language Model (VLM) won the Excellent Award at the "
             "2025 Best AI Awards International Competition (https://ai-center.ntou.edu.tw/2025BestAIAwardsResult). "
             "GitHub repository: https://github.com/AnwarHussain-1011/Golden_AI_Visionary. "
-            "Team: 吳昌鴻, 張詠晴, 李明哲, 徐歆皓, Anwar Hussain Sofi (蘇安華), supervised by Prof. Jung-Hua Wang. "
+            "Team: 吳昌鴻, 張詠晴, 李明哲, 徐歆皓, Anwar Hussain Sofi, supervised by Prof. Jung-Hua Wang. "
             "It combines YOLO classifiers/segmenters, Cleanlab automated text-pair data cleaning (Anwar's documented contribution), BLIP Vision-Language Model, "
             "and a local PyQt5 UI supporting static TLI image interpretation, video frame-by-frame analysis, Direct Cleavage (DC) alerts, and Excel summary reports."
         ),

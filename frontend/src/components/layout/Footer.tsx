@@ -24,7 +24,7 @@ export function Footer() {
             </p>
           </div>
 
-          <div>
+          <div className="rounded-xl border border-accent/25 bg-accent/5 p-5">
             <h3 className="text-xs font-semibold uppercase tracking-wider text-foreground">
               Portfolio Navigation
             </h3>
@@ -40,9 +40,9 @@ export function Footer() {
             </ul>
           </div>
 
-          <div>
+          <div className="rounded-xl border border-accent-violet/25 bg-accent-violet/5 p-5">
             <h3 className="text-xs font-semibold uppercase tracking-wider text-foreground">
-              Academic & Engineering Profiles
+              Academic &amp; Engineering Profiles
             </h3>
             <ul className="mt-3 flex flex-wrap gap-2">
               {SOCIAL_LINKS.map((link) => (
@@ -65,10 +65,7 @@ export function Footer() {
         </div>
 
         <div className="mt-10 flex flex-col items-start justify-between gap-3 border-t border-border pt-6 text-xs text-muted sm:flex-row sm:items-center">
-          <p>© {new Date().getFullYear()} {PROFILE.name}. Built with verified research & engineering records.</p>
-          <p>
-            Next.js App Router · FastAPI · Strict Zero-Fabrication Integrity
-          </p>
+          <p>© {new Date().getFullYear()} {PROFILE.name}.</p>
         </div>
       </div>
     </footer>
